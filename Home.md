@@ -1,8 +1,12 @@
 https://labs.portcullis.co.uk/tools/enum4linux/
+enum4linux -a IP
 
 **nMap Port Scan:**
 nmap -sV -O --reason IP
 nmap -T4 -sV -V --reason IP
+
+**FTP Enum**
+nmap -sV -Pn -vv -p PORTNO --script=ftp-anon,ftp-bounce,ftp-libopie,ftp-proftpd-backdoor,ftp-vsftpd-backdoor,ftp-vuln-cve2010-4221 IP
 
 **SMB Enum**
 nmap --script=smb-enum-shares.nse,smb-ls.nse,smb-enum-users.nse,smb-mbenum.nse,smb-os-discovery.nse,smb-security-mode.nse,smb-vuln-cve2009-3103.nse,smb-vuln-ms06-025.nse,smb-vuln-ms07-029.nse,smb-vuln-ms08-067.nse,smb-vuln-ms10-054.nse,smb-vuln-ms10-061.nse,smb-vuln-regsvc-dos.nse,smb-protocols.nse IP
