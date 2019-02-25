@@ -1,0 +1,1 @@
+rdesktop -u username -p password IP
